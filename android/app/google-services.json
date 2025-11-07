@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "9852235307",
+    "project_id": "inventory-app-kevinpeoples",
+    "storage_bucket": "inventory-app-kevinpeoples.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:9852235307:android:d59b78a04b1f394aa9446e",
+        "android_client_info": {
+          "package_name": "com.example.inclass15"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8i89r8iZ8vcPTEf50sEbKy6fz7hhchdE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

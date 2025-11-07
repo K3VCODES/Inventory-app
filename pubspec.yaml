@@ -1,0 +1,26 @@
+name: inclass15
+description: A Flutter Inventory Management App using Firebase Firestore.
+publish_to: "none"
+
+# ✅ Dart SDK constraint — required
+environment:
+  sdk: '^3.9.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ✅ Firebase packages
+  firebase_core: ^2.24.0
+  cloud_firestore: ^4.9.5
+
+  # Optional for icons, material components
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
